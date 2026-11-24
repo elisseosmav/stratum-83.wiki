@@ -15,7 +15,7 @@ Topics include:
 - Reproducible experiments with random seeds
 - Interpreting simulation results
 
-[Read the Grid Zero educational guide](Grid-Zero-AI-Experiment)
+[Read the Grid Zero educational guide](https://github.com/elisseosmav/stratum-83/wiki/Grid-Zero-%E2%80%94-Understanding-the-AI-Experiment)
 
 ## 🔬 Research Philosophy
 
